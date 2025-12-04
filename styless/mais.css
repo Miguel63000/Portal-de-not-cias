@@ -1,0 +1,183 @@
+
+@media (width >= 80em) {
+  & .bod{
+    height: 2rem;
+    border: 1px solid var(--stroke-color);
+    border-inline: none;
+    border-bottom: none;
+  }
+
+  & .tudo{
+    padding: 2rem;
+  }
+
+    & .la img{
+      width: 18.25rem;
+      height: 10rem;
+      position: relative;
+
+    }
+
+    & .lp {
+      margin-top: 1.5rem;
+    }
+
+  & .mais {
+    margin-right: auto;
+  }
+
+  & .tudo-border{
+    margin-top: .75rem;
+  }
+
+  & .ver{
+    position: relative;
+    width: 5rem;
+    &::before{
+      content: "";
+      width: 1rem;
+      height: 1rem;
+      margin-left: 4rem;
+      position: absolute;
+      background: url(../assets/icons/seta.svg) center/contain;
+    }
+
+    &:hover{
+      color: #1D4ED8;
+      cursor: pointer;
+    }
+  }
+
+  & .bn, & .bn1, & .bn2{
+    position: absolute;
+    padding: .1rem .5rem;
+  }
+  
+    & .spn2{
+    width: 5.8125rem;
+    height: 1.25rem;
+    background-color: #1D4ED8;
+    border-radius: 0.30rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+
+  & .spn1{
+    width: 8rem;
+    height: 1.25rem;
+    background-color: #1D4ED8;
+    border-radius: 0.30rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  & .spn {
+    width: 4.375rem;
+    height: 1.25rem;
+    background-color: #1D4ED8;
+    border-radius: 0.30rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  & .figcaption{
+    margin-top: .10rem;
+  }
+
+ & .la {
+  position: relative;
+  overflow: hidden;
+
+  & .spn, & .spn1, & .spn2{
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+  }
+ }
+}
+
+@media (width <= 25em) {
+  & .linhas {
+    width: 20.5rem;
+
+    border: 1px solid var(--stroke-color);
+    border-inline: none;
+    border-bottom: none;
+  }
+
+  & .espan{
+    margin-top: 1rem;
+    gap: 2rem;
+  }
+
+  & .caixa {
+    width: 4.375rem;
+    height: 1.25rem;
+    background-color: #1D4ED8;
+    border-radius: 0.20rem;
+  }
+
+  & .caixo {
+    width: 6rem;
+    height: 1.25rem;
+    background-color: #1D4ED8;
+    border-radius: 0.20rem;
+  }
+
+  & .caixo span{
+    position: absolute;
+    margin-left: .5rem;
+  }
+
+    & .caix {
+    width: 7.75rem;
+    height: 1.25rem;
+    background-color: #1D4ED8;
+    border-radius: 0.20rem;
+  }
+
+  & .caix span{
+    position: absolute;
+    margin-left: .5rem;
+  }
+  
+  & .caixa span{
+    position: absolute;
+    margin-left: .5rem;
+  }
+
+  & .pon {
+    margin-bottom: 1rem;
+    position: relative;
+    overflow: hidden;
+
+    & .caixa{
+      position: absolute;
+      top: 1.50rem;
+      left: .50rem;
+    }
+
+    & .caixo{
+      position: absolute;
+      top: 1.50rem;
+      left: .50rem;
+    }
+
+     & .caix {
+      position: absolute;
+      top: 1.50rem;
+      left: .50rem;
+    }
+  }
+  
+  & .pon img{
+    margin-top: 1rem;
+    width: 20.5rem;
+    height: 10rem;
+  }
+
+  & .container {
+    padding: 0.50rem;
+  }
+}

@@ -1,0 +1,63 @@
+.primary{
+  padding: 2rem 1.25rem;
+}
+
+.menu{
+  margin-right: auto;
+}
+
+.tech{
+  margin-inline: auto;
+
+  & h1{
+    color: #60A5FA;
+  }
+}
+
+.icone{
+  margin-left: auto;
+}
+
+.border{
+  height: 3rem;
+  border: 1px solid #1E293B;
+  border-inline: none;
+}
+
+.itens{
+  padding-block: 0.875rem ;
+  padding-left: 4rem;
+  padding-right: 1rem;
+}
+
+
+@media (width <= 25em ){
+  .itens{
+  padding-block: 0.875rem ;
+  padding-left: 1.25rem;
+  }
+}
+
+@media (width >= 80em){
+  .itens li{
+  position: relative;
+
+  &:hover::after{
+    content: "";
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    margin-left: 0.5rem;
+    background: url(../assets/icons/ArrowRight.svg) no-repeat center/contain;
+    cursor: pointer;
+    vertical-align: sub;
+    
+  }
+
+  &:hover{
+    color: #60A5FA; 
+    cursor: pointer;
+  }
+}
+
+}
